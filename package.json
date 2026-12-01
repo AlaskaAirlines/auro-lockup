@@ -87,6 +87,5 @@
     "LICENSE",
     "NOTICE"
   ],
-  "custom-elements.json": "custom-elements.json",
   "customElements": "custom-elements.json"
 }
