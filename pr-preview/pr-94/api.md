@@ -30,10 +30,10 @@ Pairs the Alaska Airlines logo with a product title and subtitle for the header 
 
 ### Slots
 
-| Name     | Description                                                                                                        |
-| -------- | ------------------------------------------------------------------------------------------------------------------ |
-| subtitle | A short line shown under the title, such as the name of a partner. The slot isn't shown when `variant="oneworld"`. |
-| title    | The product or site name shown next to the logo. The slot isn't shown when `variant="oneworld"`.                   |
+| Name     | Relevant when            | Description                                                                                                        |
+| -------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------ |
+| subtitle | `variant !== 'oneworld'` | A short line shown under the title, such as the name of a partner. The slot isn't shown when `variant="oneworld"`. |
+| title    | `variant !== 'oneworld'` | The product or site name shown next to the logo. The slot isn't shown when `variant="oneworld"`.                   |
 <!-- AURO-GENERATED-CONTENT:END -->
 
 ## Basic
