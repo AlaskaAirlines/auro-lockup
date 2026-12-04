@@ -19,7 +19,6 @@ Pairs the Alaska Airlines logo with a product title and subtitle for the header 
 | path       | path       |           | string                 | `/`     |                          | Sets the page the lockup links to, such as your product's home page (the link's `href`).                                                                        |
 | standard   | standard   |           | boolean                |         | `variant === 'oneworld'` | Shows the Alaska Airlines logo without its tagline in place of the logo with the tagline.<br>Applies only when `variant="oneworld"`.                            |
 | variant    | variant    |           | `oneworld`             |         |                          | Sets the lockup's layout. Use `oneworld` to show the oneworld logo in place of the divider, title, and subtitle. Leave it unset to show the title and subtitle. |
-| oneworld   | oneworld   |           | boolean                |         |                          | Deprecated: Use `variant="oneworld"` instead.<br>Shows the oneworld logo in place of the title and subtitle.                                                    |
 
 ### Methods
 
