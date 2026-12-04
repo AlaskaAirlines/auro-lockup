@@ -37,7 +37,6 @@ import tokensCss from "./styles/tokens.scss";
  *
  * @slot title - The product or site name shown next to the logo. The slot isn't shown when `variant="oneworld"`. {@relevantWhen variant !== 'oneworld'}
  * @slot subtitle - A short line shown under the title, such as the name of a partner. The slot isn't shown when `variant="oneworld"`. {@relevantWhen variant !== 'oneworld'}
- * @attr {Boolean} ondark - Deprecated: Use `appearance="inverse"` instead.
  */
 export class AuroLockup extends LitElement {
   constructor() {
@@ -49,7 +48,6 @@ export class AuroLockup extends LitElement {
   _initializeDefaults() {
     this.path = "/";
     this.standard = false;
-    this.oneworld = false;
 
     /**
      * @private
@@ -69,27 +67,6 @@ export class AuroLockup extends LitElement {
       appearance: {
         type: String,
         reflect: true
-      },
-
-      /**
-       * Deprecated: Use `appearance="inverse"` instead.
-       * Switches the lockup to colors for dark backgrounds.
-       * @deprecated Use `appearance="inverse"` instead.
-       */
-      onDark: {
-        type: Boolean,
-        reflect: true,
-        attribute: "ondark",
-      },
-
-      /**
-       * Deprecated: Use `variant="oneworld"` instead.
-       * Shows the oneworld logo in place of the title and subtitle.
-       * @deprecated Use `variant="oneworld"` instead.
-       */
-      oneworld: {
-        type: Boolean,
-        reflect: true,
       },
 
       /**
@@ -140,13 +117,6 @@ export class AuroLockup extends LitElement {
   firstUpdated() {
     // Add the tag name as an attribute if it is different than the component name
     this.runtimeUtils.handleComponentTagRename(this, "auro-lockup");
-  }
-
-  updated() {
-    // Support deprecated oneworld attribute
-    if (this.oneworld) {
-      this.setAttribute("variant", "oneworld");
-    }
   }
 
   /**
