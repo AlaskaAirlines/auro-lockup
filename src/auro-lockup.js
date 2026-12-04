@@ -37,7 +37,6 @@ import tokensCss from "./styles/tokens.scss";
  *
  * @slot title - The product or site name shown next to the logo. The slot isn't shown when `variant="oneworld"`. {@relevantWhen variant !== 'oneworld'}
  * @slot subtitle - A short line shown under the title, such as the name of a partner. The slot isn't shown when `variant="oneworld"`. {@relevantWhen variant !== 'oneworld'}
- * @attr {Boolean} ondark - Deprecated: Use `appearance="inverse"` instead.
  */
 export class AuroLockup extends LitElement {
   constructor() {
@@ -69,17 +68,6 @@ export class AuroLockup extends LitElement {
       appearance: {
         type: String,
         reflect: true
-      },
-
-      /**
-       * Deprecated: Use `appearance="inverse"` instead.
-       * Switches the lockup to colors for dark backgrounds.
-       * @deprecated Use `appearance="inverse"` instead.
-       */
-      onDark: {
-        type: Boolean,
-        reflect: true,
-        attribute: "ondark",
       },
 
       /**
