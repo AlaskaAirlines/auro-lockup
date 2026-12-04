@@ -42,4 +42,15 @@ describe("auro-lockup", () => {
     await expect(logo).to.be.visible;
     await expect(headerTitle).to.not.exist;
   });
+
+  it("ignores the removed oneworld attribute", async () => {
+    const el = await fixture(html`
+      <auro-lockup oneworld></auro-lockup>
+    `);
+
+    const logo = el.shadowRoot.querySelector(".oneworldLogo");
+
+    await expect(el.hasAttribute("variant")).to.be.false;
+    await expect(logo).to.not.exist;
+  });
 });

@@ -48,7 +48,6 @@ export class AuroLockup extends LitElement {
   _initializeDefaults() {
     this.path = "/";
     this.standard = false;
-    this.oneworld = false;
 
     /**
      * @private
@@ -68,16 +67,6 @@ export class AuroLockup extends LitElement {
       appearance: {
         type: String,
         reflect: true
-      },
-
-      /**
-       * Deprecated: Use `variant="oneworld"` instead.
-       * Shows the oneworld logo in place of the title and subtitle.
-       * @deprecated Use `variant="oneworld"` instead.
-       */
-      oneworld: {
-        type: Boolean,
-        reflect: true,
       },
 
       /**
@@ -128,13 +117,6 @@ export class AuroLockup extends LitElement {
   firstUpdated() {
     // Add the tag name as an attribute if it is different than the component name
     this.runtimeUtils.handleComponentTagRename(this, "auro-lockup");
-  }
-
-  updated() {
-    // Support deprecated oneworld attribute
-    if (this.oneworld) {
-      this.setAttribute("variant", "oneworld");
-    }
   }
 
   /**
