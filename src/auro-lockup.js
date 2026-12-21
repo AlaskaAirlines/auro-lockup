@@ -26,17 +26,19 @@ import tokensCss from "./styles/tokens.scss";
  * - **oneworld logo**: `variant="oneworld"` shows the oneworld logo in place of the title and subtitle.
  * - **Links to your site**: `path` sets where the lockup links, `/` by default.
  *
- * @example
+ * **Example:**
+ * ```html
  * <auro-lockup>
  *   <span slot="title">Product name</span>
  *   <span slot="subtitle">Powered by partner name</span>
  * </auro-lockup>
+ * ```
  *
  * @summary A header logo lockup that pairs the Alaska Airlines logo with a product title and subtitle.
  * @customElement auro-lockup
  *
- * @slot title - The product or site name shown next to the logo. The slot isn't shown when `variant="oneworld"`. {@relevantWhen variant !== 'oneworld'}
- * @slot subtitle - A short line shown under the title, such as the name of a partner. The slot isn't shown when `variant="oneworld"`. {@relevantWhen variant !== 'oneworld'}
+ * @slot title - The product or site name shown next to the logo. The slot isn't shown when `variant="oneworld"`. {@relevantWhen variant !== 'oneworld'} {@category ui}
+ * @slot subtitle - A short line shown under the title, such as the name of a partner. The slot isn't shown when `variant="oneworld"`. {@relevantWhen variant !== 'oneworld'} {@category ui}
  */
 export class AuroLockup extends LitElement {
   constructor() {
@@ -63,6 +65,7 @@ export class AuroLockup extends LitElement {
       /**
        * Sets the lockup's colors to match its background. Use `inverse` on dark backgrounds, and leave it unset or use `default` on light backgrounds.
        * @type {'default' | 'inverse'}
+       * @category ui
        */
       appearance: {
         type: String,
@@ -72,6 +75,7 @@ export class AuroLockup extends LitElement {
       /**
        * Sets the page the lockup links to, such as your product's home page (the link's `href`).
        * @default '/'
+       * @category behavior
        */
       path: {
         type: String,
@@ -81,6 +85,7 @@ export class AuroLockup extends LitElement {
        * Shows the Alaska Airlines logo without its tagline in place of the logo with the tagline.
        * Applies only when `variant="oneworld"`.
        * @relevantWhen variant === 'oneworld'
+       * @category ui
        */
       standard: {
         type: Boolean,
@@ -90,6 +95,7 @@ export class AuroLockup extends LitElement {
       /**
        * Sets the lockup's layout. Use `oneworld` to show the oneworld logo in place of the divider, title, and subtitle. Leave it unset to show the title and subtitle.
        * @type {'oneworld'}
+       * @category ui
        */
       variant: {
         type: String,
