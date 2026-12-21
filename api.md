@@ -11,14 +11,20 @@ Pairs the Alaska Airlines logo with a product title and subtitle for the header 
 - **oneworld logo**: `variant="oneworld"` shows the oneworld logo in place of the title and subtitle.
 - **Links to your site**: `path` sets where the lockup links, `/` by default.
 
+**Example:**
+<pre class="language-html"><code class="language-html">&lt;auro-lockup&gt;
+  &lt;span slot="title"&gt;Product name&lt;/span&gt;
+  &lt;span slot="subtitle"&gt;Powered by partner name&lt;/span&gt;
+&lt;/auro-lockup&gt;</code></pre>
+
 ### Properties and attributes
 
-| Properties | Attributes | Modifiers | Type                   | Default | Relevant when            | Description                                                                                                                                                     |
-| ---------- | ---------- | --------- | ---------------------- | ------- | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| appearance | appearance |           | `default` \| `inverse` |         |                          | Sets the lockup's colors to match its background. Use `inverse` on dark backgrounds, and leave it unset or use `default` on light backgrounds.                  |
-| path       | path       |           | string                 | `/`     |                          | Sets the page the lockup links to, such as your product's home page (the link's `href`).                                                                        |
-| standard   | standard   |           | boolean                |         | `variant === 'oneworld'` | Shows the Alaska Airlines logo without its tagline in place of the logo with the tagline.<br>Applies only when `variant="oneworld"`.                            |
-| variant    | variant    |           | `oneworld`             |         |                          | Sets the lockup's layout. Use `oneworld` to show the oneworld logo in place of the divider, title, and subtitle. Leave it unset to show the title and subtitle. |
+| Properties | Attributes | Modifiers | Type                   | Default | Category | Relevant when            | Description                                                                                                                                                     |
+| ---------- | ---------- | --------- | ---------------------- | ------- | -------- | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| appearance | appearance |           | `default` \| `inverse` |         | ui       |                          | Sets the lockup's colors to match its background. Use `inverse` on dark backgrounds, and leave it unset or use `default` on light backgrounds.                  |
+| standard   | standard   |           | boolean                |         | ui       | `variant === 'oneworld'` | Shows the Alaska Airlines logo without its tagline in place of the logo with the tagline.<br>Applies only when `variant="oneworld"`.                            |
+| variant    | variant    |           | `oneworld`             |         | ui       |                          | Sets the lockup's layout. Use `oneworld` to show the oneworld logo in place of the divider, title, and subtitle. Leave it unset to show the title and subtitle. |
+| path       | path       |           | string                 | `/`     | behavior |                          | Sets the page the lockup links to, such as your product's home page (the link's `href`).                                                                        |
 
 ### Methods
 
@@ -28,11 +34,13 @@ Pairs the Alaska Airlines logo with a product title and subtitle for the header 
 
 ### Slots
 
-| Name     | Relevant when            | Description                                                                                                        |
-| -------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------ |
-| subtitle | `variant !== 'oneworld'` | A short line shown under the title, such as the name of a partner. The slot isn't shown when `variant="oneworld"`. |
-| title    | `variant !== 'oneworld'` | The product or site name shown next to the logo. The slot isn't shown when `variant="oneworld"`.                   |
+| Name     | Category | Relevant when            | Description                                                                                                        |
+| -------- | -------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------ |
+| subtitle | ui       | `variant !== 'oneworld'` | A short line shown under the title, such as the name of a partner. The slot isn't shown when `variant="oneworld"`. |
+| title    | ui       | `variant !== 'oneworld'` | The product or site name shown next to the logo. The slot isn't shown when `variant="oneworld"`.                   |
 <!-- AURO-GENERATED-CONTENT:END -->
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../docs/pages/examples.md) -->
+<!-- The below content is automatically added from ./../docs/pages/examples.md -->
 
 ## Basic
 
@@ -49,7 +57,6 @@ Pairs the Alaska Airlines logo with a product title and subtitle for the header 
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/basic.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-lockup&gt;
   &lt;span slot="title"&gt;Place title text here&lt;/span&gt;
   &lt;span slot="subtitle"&gt;Place subtitle text here&lt;/span&gt;
@@ -76,7 +83,6 @@ Use `appearance="inverse"` for the proper presentation on a darker background.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/inverse-appearance.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/inverse-appearance.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-lockup appearance="inverse"&gt;
   &lt;span slot="title"&gt;Product Name&lt;/span&gt;
   &lt;span slot="subtitle"&gt;Powered by Partner Name&lt;/span&gt;
@@ -93,7 +99,6 @@ Use `appearance="inverse"` for the proper presentation on a darker background.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/inverse-appearance-2.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/inverse-appearance-2.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-lockup appearance="inverse" variant="oneworld"&gt;&lt;/auro-lockup&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
@@ -107,7 +112,6 @@ Use `appearance="inverse"` for the proper presentation on a darker background.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/inverse-appearance-3.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/inverse-appearance-3.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-lockup appearance="inverse" standard variant="oneworld"&gt;&lt;/auro-lockup&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
@@ -126,7 +130,6 @@ Use `variant="oneworld"` to replace the product name and tag line with one**Worl
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/oneworld.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/oneworld.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-lockup variant="oneworld"&gt;&lt;/auro-lockup&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
@@ -145,7 +148,6 @@ Use the `path` attribute to set the page the lockup links to. The default is `/`
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/path.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/path.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-lockup path="https://www.alaskaair.com"&gt;&lt;/auro-lockup&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
@@ -164,7 +166,6 @@ When `variant="oneworld"` is set, use the `standard` attribute to show the Alask
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/standard.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/standard.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-lockup standard variant="oneworld"&gt;&lt;/auro-lockup&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
@@ -187,7 +188,6 @@ Use the `title` slot for the product or site name, shown next to the logo.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/title.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/title.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-lockup&gt;
   &lt;span slot="title"&gt;Product Name&lt;/span&gt;
 &lt;/auro-lockup&gt;</code></pre>
@@ -210,7 +210,6 @@ Use the `subtitle` slot for a short line under the title, such as the name of a 
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/subtitle.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/subtitle.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-lockup&gt;
   &lt;span slot="subtitle"&gt;Powered by Partner Name&lt;/span&gt;
 &lt;/auro-lockup&gt;</code></pre>
@@ -223,7 +222,6 @@ Restyle the component by changing the values of the following CSS custom propert
 
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/tokens.scss) -->
 <!-- The below code snippet is automatically added from ./../src/styles/tokens.scss -->
-
 <pre class="language-scss"><code class="language-scss">@use "@aurodesignsystem/design-tokens/dist/legacy/auro-classic/SCSSVariables" as vac;
 @use "@aurodesignsystem/design-tokens/dist/themes/alaska/SCSSVariables--alaska" as v;
 &#10;:host {
@@ -232,4 +230,5 @@ Restyle the component by changing the values of the following CSS custom propert
   --ds-auro-lockup-subtitle-color: var(--ds-basic-color-texticon-muted, #{v.$ds-basic-color-texticon-muted});
   --ds-auro-lockup-title-color: var(--ds-basic-color-texticon-accent1, #{v.$ds-basic-color-texticon-accent1});
 }</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
 <!-- AURO-GENERATED-CONTENT:END -->
